@@ -2,7 +2,7 @@
 
 # Hey, I'm Dherazlin 👋
 
-### Information Technology Student · Full-Stack Developer
+### Information Technology Student · Full-Stack Developer and interested in Cybersecurity
 
 Mumbai, India
 
