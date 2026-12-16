@@ -9,7 +9,7 @@ Mumbai, India
 I build full-stack web applications, AI-powered systems, and realtime experiences. I'm currently focused on strengthening my backend development skills while building practical projects and exploring modern technologies.
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square\&logo=gmail\&logoColor=white)](dherazlinjb06@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/dherazlin))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/dherazlin)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)](https://github.com/Dherazlin)
 
 </div>
